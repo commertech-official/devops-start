@@ -145,9 +145,58 @@ spare = [("spare_1", 55.7522, 37.6155),
          ("spare_3", 65.7873, 46.2505)]
 print(spare)
 
-#__task_2_dicitionary_of_me
+#__task_3_dicitionary_of_me
 of_me = {"name": "dial",
          "rost": "180",
          "love_color": "black",
          "love_actor": "rivz"}
 print(of_me)
+
+#__task_4_dicitionary_of_me
+
+of_me_new = {"rost": "180",
+         "love_color": "black",
+         "love_actor": "rivz"}
+
+question = input("Что узнать (rost / love_color / love_actor)? ")
+
+if question in of_me_new   :
+    print("Результат:", of_me_new[question])
+else:
+    print("Такого ключа нет. Доступные:", ", ".join(of_me))
+
+#__task_5_dicitionary_of_me
+
+musicians_songs = {"Slipknot": ["Duality", "Psychosocial", "Wait and Bleed"],
+                   "Mayhem": ["Freezing Moon", "Chainsaw Gutsfuck", "Pagan Fears"],
+                   "Burzum": ["Dunkelheit", "Tomhet", "Jesu Dod"],
+                   "Archgoat": ["song_1", "song_2"],   # впиши свои
+                   "Avsky": ["song_1", "song_2"]}      # впиши свои
+
+for band, songs in musicians_songs.items():
+    print(f"{band}: {', '.join(songs)}")
+
+#__task_6_dicitionary_of_me
+
+#Множество — неупорядоченный набор уникальных элементов, без ключей и без дублей:
+#Python
+
+genres = {"black metal", "nu metal", "black metal", "thrash"}
+print(genres)            # {'black metal', 'nu metal', 'thrash'} — дубль исчез
+genres.add("death")      # добавить элемент
+"thrash" in genres       # проверка вхождения — очень быстрая
+
+#Сравнение со знакомыми тебе контейнерами:
+#Список [] 	Кортеж () 	Словарь {} 	Множество set()  
+#Порядок элементов	Да	Да	Да	Нет
+#Дубли разрешены	Да	Да	Ключи — нет	Нет, дубли выкидываются
+#Можно менять	Да	Нет	Да	Да
+#Поиск «есть ли элемент»	Медленно, перебором	Медленно, перебором	Мгновенно по ключу	Мгновенно
+#Когда брать множество:
+
+    #Убрать дубли — классика жанра: unique = set(my_list).
+    #Быстрая проверка вхождения — если список большой и нужно много раз спрашивать «есть ли такой элемент», множество отвечает мгновенно, список перебирает всё подряд.
+    #Математика на наборах — объединение, пересечение, разность. Например, сравнить твои треки с моими: my & your — общие песни, my | your — всё вместе, my - your — что есть у меня, но нет у тебя.
+
+#Когда НЕ брать: нужен порядок («первая песня в альбоме»), нужны дубли или нужно обращаться по индексу — множество всё это не умеет, тут нужен список.
+#Если препод просит оформить третий ответ текстом — могу переписать его в форму мини-ответа для отчёта, скажи.
