@@ -1,0 +1,21 @@
+# Локальные секреты и переменные — НИКОГДА не коммитим (тут IAM-токен!)
+terraform.tfvars
+*.tfvars
+*.auto.tfvars
+
+# Состояние инфраструктуры
+*.tfstate
+*.tfstate.*
+
+# Служебная папка провайдеров и модулей
+.terraform/
+.terraform.lock.hcl
+
+# Логи падений и временные файлы
+crash.log
+crash.*.log
+*.tfplan
+
+# CLI-конфиг, если вдруг попадёт в проект
+.terraformrc
+terraform.rc
